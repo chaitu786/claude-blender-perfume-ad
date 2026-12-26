@@ -1,0 +1,4 @@
+perfume/
+*.glb
+*.png
+__pycache__/
